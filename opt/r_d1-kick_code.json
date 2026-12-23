@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "d1-kick",
+  "case": "code",
+  "rep": 1,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 452.0,
+  "decode_tok_s": 106.9,
+  "wall_s": 15.1,
+  "reasoning_chars": 6735,
+  "answer_head": ""
+ },
+ {
+  "engine": "d1-kick",
+  "case": "code",
+  "rep": 2,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 413.2,
+  "decode_tok_s": 103.0,
+  "wall_s": 15.67,
+  "reasoning_chars": 6573,
+  "answer_head": ""
+ }
+]

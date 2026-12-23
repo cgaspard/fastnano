@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-d1",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 378.6,
+  "decode_tok_s": 83.3,
+  "wall_s": 19.32,
+  "reasoning_chars": 4483,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio was hidden inside the lighthouse cistern, wrapped in oilcloth and beside a note in faded pencil: *For tomorrow. Not today.*\n\nK"
+ },
+ {
+  "engine": "fast-d1",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1544,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 386.1,
+  "decode_tok_s": 82.8,
+  "wall_s": 18.76,
+  "reasoning_chars": 2295,
+  "answer_head": "### The Forecast\n\nThe radio was hidden in the lighthouse cellar, wrapped in oilcloth and wedged behind a shelf of paint tins. It was a small wooden box with one"
+ }
+]

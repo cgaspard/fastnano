@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "final-b",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 410.0,
+  "decode_tok_s": 100.1,
+  "wall_s": 16.09,
+  "reasoning_chars": 7032,
+  "answer_head": ""
+ },
+ {
+  "engine": "final-b",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 358.8,
+  "decode_tok_s": 97.6,
+  "wall_s": 16.52,
+  "reasoning_chars": 5194,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nOn the twenty-third of October, the keeper found the radio behind the fallen foghorn shed.\n\nA storm the night before had torn the shed f"
+ }
+]

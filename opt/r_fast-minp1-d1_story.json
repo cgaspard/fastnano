@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-minp1-d1",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 391.3,
+  "decode_tok_s": 80.6,
+  "wall_s": 19.95,
+  "reasoning_chars": 5244,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio appeared behind the chart cabinet on a Tuesday, though Tomas had searched that wall twice already. It was a squat black box wi"
+ },
+ {
+  "engine": "fast-minp1-d1",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.14,
+  "prefill_tok_s": 335.4,
+  "decode_tok_s": 80.6,
+  "wall_s": 19.99,
+  "reasoning_chars": 6983,
+  "answer_head": ""
+ }
+]

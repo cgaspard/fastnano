@@ -1,0 +1,50 @@
+{
+ "story": {
+  "n": 899,
+  "entropy_p": 1.1292316913604736,
+  "p_max_mean": 0.6386045217514038,
+  "top1 agree (exact head)": 0.4949944019317627,
+  "greedy-draft match prob  E[p(argmax q)]": 0.415079265832901,
+  "overlap exact tau=0.6": 0.49625179171562195,
+  "overlap exact tau=0.8": 0.5081577897071838,
+  "overlap exact tau=1.0": 0.5085094571113586,
+  "overlap exact tau=1.2": 0.49620452523231506,
+  "overlap 4bit tau=0.6": 0.49324724078178406,
+  "overlap 4bit tau=0.8": 0.5042976140975952,
+  "overlap 4bit tau=1.0": 0.5042252540588379,
+  "overlap 4bit tau=1.2": 0.49086296558380127,
+  "overlap exact tau=1 no-trunc-q": 0.49684396386146545
+ },
+ "code": {
+  "n": 899,
+  "entropy_p": 0.7719321846961975,
+  "p_max_mean": 0.7288326621055603,
+  "top1 agree (exact head)": 0.6117908358573914,
+  "greedy-draft match prob  E[p(argmax q)]": 0.5417774319648743,
+  "overlap exact tau=0.6": 0.614075243473053,
+  "overlap exact tau=0.8": 0.6273507475852966,
+  "overlap exact tau=1.0": 0.6303653717041016,
+  "overlap exact tau=1.2": 0.6206704378128052,
+  "overlap 4bit tau=0.6": 0.6061115264892578,
+  "overlap 4bit tau=0.8": 0.6190499663352966,
+  "overlap 4bit tau=1.0": 0.6219947338104248,
+  "overlap 4bit tau=1.2": 0.6126651763916016,
+  "overlap exact tau=1 no-trunc-q": 0.6244924068450928
+ },
+ "explain": {
+  "n": 899,
+  "entropy_p": 0.5327467322349548,
+  "p_max_mean": 0.8062556385993958,
+  "top1 agree (exact head)": 0.6518353223800659,
+  "greedy-draft match prob  E[p(argmax q)]": 0.6141193509101868,
+  "overlap exact tau=0.6": 0.6658462882041931,
+  "overlap exact tau=0.8": 0.6718810796737671,
+  "overlap exact tau=1.0": 0.6698439717292786,
+  "overlap exact tau=1.2": 0.6590559482574463,
+  "overlap 4bit tau=0.6": 0.6630839109420776,
+  "overlap 4bit tau=0.8": 0.6687741279602051,
+  "overlap 4bit tau=1.0": 0.6663132309913635,
+  "overlap 4bit tau=1.2": 0.6552966237068176,
+  "overlap exact tau=1 no-trunc-q": 0.6640403270721436
+ }
+}

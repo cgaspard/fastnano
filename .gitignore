@@ -1,0 +1,39 @@
+# This folder also holds the model weights (official/, mlx/), the Python environment (.venv/), a llama.cpp checkout (src/)
+# and server caches.
+# Everything is ignored unless it is listed here.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTICE
+!/setup.sh
+!/serve-fast.sh
+!/serve.sh
+!/opt/
+!/bench/
+!/tests/
+
+# bench/: the benchmark client and the llama.cpp baseline records; not the server logs its scripts write
+/bench/*.log
+
+# tests/: only the long-prompt document the benchmark uses
+/tests/*
+!/tests/incident.txt
+
+# opt/: code, notes and small result files; not the server home (settings, logs, 18 GB of prefix cache)
+/opt/omlx-home/
+
+# opt/val/: scripts and the small reference files; the large captured arrays can be regenerated
+/opt/val/*
+!/opt/val/*.py
+!/opt/val/*.txt
+!/opt/val/*.json
+!/opt/val/gen_*.npy
+!/opt/val/copy_rec_w16.npz
+!/opt/val/lookup_traj*.npz
+!/opt/val/conf_d3.npz
+
+__pycache__/
+*.pyc
+*.pid
+.DS_Store

@@ -1,0 +1,54 @@
+release tensors: 60861
+[     2s] top: 12 tensors 2.49 GB
+[     2s] mtp: 37 tensors 1.78 GB
+[     2s] block 0: 25 tensors 0.15 GB
+[     3s] block 1: 25 tensors 0.15 GB
+[     3s] block 2: 15 tensors 0.07 GB
+[     3s] block 3: 44 tensors 1.78 GB
+[     4s] block 4: 40 tensors 1.81 GB
+[     5s] block 5: 40 tensors 1.81 GB
+[     5s] block 6: 15 tensors 0.07 GB
+[     5s] block 7: 44 tensors 1.78 GB
+[     6s] block 8: 40 tensors 1.81 GB
+[     7s] block 9: 40 tensors 1.81 GB
+[     7s] block 10: 40 tensors 1.81 GB
+[     8s] block 11: 15 tensors 0.07 GB
+[     8s] block 12: 44 tensors 1.78 GB
+[     9s] block 13: 40 tensors 1.81 GB
+[    10s] block 14: 40 tensors 1.81 GB
+[    10s] block 15: 40 tensors 1.81 GB
+[    10s] block 16: 15 tensors 0.07 GB
+[    11s] block 17: 44 tensors 1.78 GB
+[    12s] block 18: 40 tensors 1.81 GB
+[    12s] block 19: 40 tensors 1.81 GB
+[    13s] block 20: 40 tensors 1.81 GB
+[    13s] block 21: 15 tensors 0.07 GB
+[    14s] block 22: 44 tensors 1.78 GB
+[    15s] block 23: 40 tensors 1.81 GB
+[    15s] block 24: 40 tensors 1.81 GB
+[    16s] block 25: 40 tensors 1.81 GB
+[    16s] block 26: 15 tensors 0.07 GB
+[    17s] block 27: 44 tensors 1.78 GB
+[    18s] block 28: 40 tensors 1.81 GB
+[    19s] block 29: 40 tensors 1.81 GB
+[    20s] block 30: 40 tensors 1.81 GB
+[    20s] block 31: 15 tensors 0.07 GB
+[    21s] block 32: 44 tensors 1.78 GB
+[    22s] block 33: 40 tensors 1.81 GB
+[    23s] block 34: 40 tensors 1.81 GB
+[    23s] block 35: 15 tensors 0.07 GB
+[    23s] block 36: 44 tensors 1.78 GB
+[    24s] block 37: 40 tensors 1.81 GB
+[    24s] block 38: 25 tensors 0.15 GB
+[    24s] block 39: 25 tensors 0.15 GB
+trunk 8-bit tensors: 217 params 4.21B mean SNR ours 45.31 dB vs Q8_0 45.25 dB
+  worst vs Q8_0: language_model.model.layers.7.mlp.shared_experts.w2.weight             ours 44.94  q8_0 45.29
+  worst vs Q8_0: language_model.model.layers.1.mlp.w2.weight                            ours 44.79  q8_0 45.11
+  worst vs Q8_0: language_model.model.layers.3.mlp.shared_experts.w2.weight             ours 45.02  q8_0 45.25
+  worst vs Q8_0: language_model.model.layers.8.mlp.shared_experts.w2.weight             ours 45.07  q8_0 45.25
+  worst vs Q8_0: language_model.model.layers.10.mlp.shared_experts.w2.weight            ours 45.12  q8_0 45.25
+  worst vs Q8_0: language_model.model.layers.9.mlp.shared_experts.w2.weight             ours 45.08  q8_0 45.18
+  worst vs Q8_0: language_model.model.layers.5.mlp.shared_experts.w2.weight             ours 45.11  q8_0 45.15
+  worst vs Q8_0: language_model.model.layers.4.mlp.shared_experts.w2.weight             ours 45.18  q8_0 45.22
+done ~/models/mistral-5-nano/mlx/nano-q8g64
+EXIT 0

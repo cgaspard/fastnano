@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "final-a",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 392.0,
+  "decode_tok_s": 84.6,
+  "wall_s": 19.02,
+  "reasoning_chars": 7060,
+  "answer_head": ""
+ },
+ {
+  "engine": "final-a",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.2,
+  "prefill_tok_s": 245.8,
+  "decode_tok_s": 85.6,
+  "wall_s": 18.87,
+  "reasoning_chars": 7247,
+  "answer_head": ""
+ }
+]

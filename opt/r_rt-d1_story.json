@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "rt-d1",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 389.0,
+  "decode_tok_s": 91.2,
+  "wall_s": 17.67,
+  "reasoning_chars": 6867,
+  "answer_head": "### Tomorrow\u2019s Weather"
+ },
+ {
+  "engine": "rt-d1",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 384.0,
+  "decode_tok_s": 91.3,
+  "wall_s": 17.65,
+  "reasoning_chars": 7068,
+  "answer_head": ""
+ }
+]

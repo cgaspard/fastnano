@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-minp0-d3",
+  "case": "code",
+  "rep": 1,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.16,
+  "prefill_tok_s": 375.1,
+  "decode_tok_s": 88.8,
+  "wall_s": 18.18,
+  "reasoning_chars": 6503,
+  "answer_head": ""
+ },
+ {
+  "engine": "fast-minp0-d3",
+  "case": "code",
+  "rep": 2,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.19,
+  "prefill_tok_s": 327.2,
+  "decode_tok_s": 88.4,
+  "wall_s": 18.28,
+  "reasoning_chars": 6572,
+  "answer_head": ""
+ }
+]

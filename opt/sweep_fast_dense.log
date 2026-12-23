@@ -1,0 +1,30 @@
+=== fast fixed depth 1
+  fast-d1                      story   rep1  prefill 378.6 tok/s  decode 83.3 tok/s  (1600 tok)
+  fast-d1                      story   rep2  prefill 386.1 tok/s  decode 82.8 tok/s  (1544 tok)
+  fast-d1                      code    rep1  prefill 439.7 tok/s  decode 90.2 tok/s  (1600 tok)
+  fast-d1                      code    rep2  prefill 413.1 tok/s  decode 88.6 tok/s  (1600 tok)
+[fastnano] sparse expert down-projection on 29 MoE layers (17.7s, active 80.6 GB)
+2026-12-22 19:55:16,267 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[1] finish=length tokens=1600 cycles=1038 tok/cycle=1.54 accept=551/1035 (53.2%) depth[d1=551/1035] copy=5/21 in 3 emits[init=2,draft=556,bonus=555,verify=487] timing[backbone=18042.2ms mtp=524.0ms sample=36.3ms cache=79.4ms]
+2026-12-22 19:55:35,051 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[2] finish=stop tokens=1545 cycles=1017 tok/cycle=1.52 accept=514/1014 (50.7%) depth[d1=514/1014] copy=8/21 in 3 emits[init=2,draft=522,bonus=519,verify=502] timing[backbone=17539.2ms mtp=509.3ms sample=36.1ms cache=79.2ms]
+2026-12-22 19:55:53,365 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[4] finish=length tokens=1600 cycles=955 tok/cycle=1.68 accept=635/953 (66.6%) depth[d1=635/953] copy=4/14 in 2 emits[init=2,draft=639,bonus=639,verify=320] timing[backbone=16673.7ms mtp=490.7ms sample=34.1ms cache=54.3ms]
+2026-12-22 19:56:11,570 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[5] finish=length tokens=1600 cycles=960 tok/cycle=1.67 accept=635/960 (66.1%) depth[d1=635/960] emits[init=2,draft=635,bonus=638,verify=325] timing[backbone=16965.2ms mtp=508.8ms sample=35.3ms cache=55.9ms]
+=== fast fixed depth 2
+  fast-d2                      story   rep1  prefill 379.4 tok/s  decode 84.4 tok/s  (1600 tok)
+  fast-d2                      story   rep2  prefill 383.2 tok/s  decode 80.4 tok/s  (1600 tok)
+  fast-d2                      code    rep1  prefill 438.0 tok/s  decode 95.4 tok/s  (1600 tok)
+  fast-d2                      code    rep2  prefill 411.8 tok/s  decode 95.7 tok/s  (1600 tok)
+[fastnano] sparse expert down-projection on 29 MoE layers (18.3s, active 80.6 GB)
+2026-12-22 19:57:06,168 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[1] finish=length tokens=1600 cycles=900 tok/cycle=1.78 accept=697/1379 (50.5%) depth[d1=479/900,d2=218/479] emits[init=2,draft=697,bonus=219,verify=682] timing[backbone=17281.5ms mtp=980.7ms sample=35.8ms cache=116.1ms]
+2026-12-22 19:57:26,212 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[2] finish=length tokens=1600 cycles=946 tok/cycle=1.69 accept=647/1400 (46.2%) depth[d1=454/946,d2=193/454] emits[init=2,draft=647,bonus=198,verify=753] timing[backbone=18197.0ms mtp=1017.5ms sample=37.3ms cache=130.1ms]
+2026-12-22 19:57:43,555 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[4] finish=length tokens=1600 cycles=791 tok/cycle=2.02 accept=805/1304 (61.7%) depth[d1=513/791,d2=292/513] emits[init=2,draft=805,bonus=294,verify=499] timing[backbone=15303.7ms mtp=869.7ms sample=31.3ms cache=89.8ms]
+2026-12-22 19:58:00,418 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[5] finish=length tokens=1600 cycles=786 tok/cycle=2.04 accept=807/1285 (62.8%) depth[d1=499/786,d2=308/499] emits[init=2,draft=807,bonus=313,verify=478] timing[backbone=15231.0ms mtp=876.0ms sample=31.5ms cache=86.8ms]
+=== fast fixed depth 3
+  fast-d3                      story   rep1  prefill 386.9 tok/s  decode 70.9 tok/s  (1600 tok)
+  fast-d3                      story   rep2  prefill 327.7 tok/s  decode 72.4 tok/s  (1600 tok)
+  fast-d3                      code    rep1  prefill 389.1 tok/s  decode 87.2 tok/s  (1600 tok)
+  fast-d3                      code    rep2  prefill 335.5 tok/s  decode 87.6 tok/s  (1600 tok)
+[fastnano] sparse expert down-projection on 29 MoE layers (17.9s, active 80.6 GB)
+2026-12-22 19:58:58,136 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[1] finish=length tokens=1600 cycles=898 tok/cycle=1.78 accept=697/1527 (45.6%) depth[d1=451/898,d2=178/451,d3=68/178] emits[init=2,draft=697,bonus=71,verify=830] timing[backbone=20245.3ms mtp=1542.8ms sample=38.0ms cache=150.6ms]
+2026-12-22 19:59:20,375 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[2] finish=length tokens=1600 cycles=882 tok/cycle=1.81 accept=711/1510 (47.1%) depth[d1=439/882,d2=189/439,d3=83/189] emits[init=2,draft=711,bonus=88,verify=799] timing[backbone=19847.5ms mtp=1508.3ms sample=37.4ms cache=147.8ms]
+2026-12-22 19:59:39,325 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[4] finish=length tokens=1600 cycles=726 tok/cycle=2.20 accept=870/1456 (59.8%) depth[d1=455/726,d2=275/455,d3=140/275] emits[init=2,draft=870,bonus=142,verify=586] timing[backbone=16473.9ms mtp=1238.3ms sample=31.8ms cache=110.3ms]
+2026-12-22 19:59:57,775 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - MTP[5] finish=length tokens=1600 cycles=723 tok/cycle=2.21 accept=869/1451 (59.9%) depth[d1=472/720,d2=259/472,d3=138/259] copy=2/21 in 3 emits[init=2,draft=871,bonus=142,verify=585] timing[backbone=16383.7ms mtp=1247.6ms sample=31.3ms cache=110.7ms]

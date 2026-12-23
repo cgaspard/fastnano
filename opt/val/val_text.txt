@@ -1,0 +1,252 @@
+---
+license: other
+license_name: mistral-5-ecosystem-open-weight-license
+license_link: LICENSE.md
+language:
+- en
+- fr
+- de
+- es
+- pt
+- it
+- ja
+- ko
+- ru
+- zh
+- ar
+- fa
+- id
+- ms
+- ne
+- pl
+- ro
+- sr
+- sv
+- tr
+- uk
+- vi
+- hi
+- bn
+- bg
+- hr
+- cs
+- da
+- nl
+- et
+- fi
+- el
+- hu
+- ga
+- lv
+- lt
+- mt
+- sk
+- sl
+- th
+- he
+- ta
+- te
+- kn
+- ml
+- mr
+- gu
+- ur
+- or
+tags:
+- vLLM
+pipeline_tag: image-text-to-text
+---
+
+# Mistral 5 Nano - NemoChonk 95B (Preview)
+
+Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU.
+
+Key strengths:
+
+- Frontier-class intelligence with only 6.7B active parameters, which keeps inference cost low at high volume.
+- Small GPU footprint: runs on one H100 or H200.
+- 1M-token context window for long documents and extended agentic sessions.
+- Multimodal input: text and image in, text out.
+- Tunable reasoning effort (low, high, max) to trade response time for accuracy on a per-request basis.
+
+Mistral 5 Nano Preview is the first model we jointly pretrained with NVIDIA through the Nemotron Coalition.
+
+To be aware of our future releases, we encourage you to follow Mistral on Hugging Face:
+[![Follow us on HF ](https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-us-on-hf-lg.svg)](https://huggingface.co/mistralai)
+
+## Specifications
+
+| Specification | Value |
+| --- | --- |
+| Total parameters | 95.2B |
+| Active parameters | 6.7B |
+| Context window | 1M tokens |
+| Precision | MXFP4 |
+| Required hardware | 1x H100 or 1x H200 (FP8) |
+| Tokenizer | n4-v6 (~262k vocabulary) |
+| Modalities | Text and image input, text output |
+| Reasoning effort | Low / High / Max (default: High) |
+| License | Mistral 5 Ecosystem Open-Weight License |
+
+## Intended Use
+
+Mistral 5 Nano Preview is built for developers and enterprises that need frontier-class language and vision capabilities on a small GPU footprint. It fits high-volume production workloads such as chat and copilots, code generation, summarization, translation across its roughly 50 supported languages, and long-document or agentic workflows that take advantage of its 1M-token context window. It also gives researchers a frontier-class model they can run and fine-tune locally. Mistral 5 Nano Preview is not designed for medical diagnosis, legal advice, or other high-stakes decisions without human review.
+
+## Usage Guidelines
+
+**Reasoning effort:**
+
+| Effort | Characteristics |
+| --- | --- |
+| Low | Fastest responses, suited to simple and well-defined tasks |
+| High (default) | Balances response time and accuracy for most workloads |
+| Max | Most thorough reasoning, suited to complex multi-step task |
+
+**Prompting tips:**
+
+- Give the model a clear system message that states the task, the desired format, and any constraints.
+- Use few-shot examples when the output needs to follow a specific structure.
+- For agentic workflows, decompose the task into explicit steps and define the tools the model can call.
+- Set reasoning effort per request: low for latency-sensitive calls, max for complex reasoning.
+
+**Recommended sampling:** `temperature=1.0`, `top_p=1.0` and `min_p=0.005`.
+
+## Benchmarks
+
+### Artificial Analysis Intelligence Index v5.0.2
+
+| Benchmark | Mistral 5 Nano Preview (Max)<br>95.2B total, 6.7B active | Inkling 2 Small<br>594B total, 17B active | Qwen4 35B A3B (xhigh)<br>35B total, 3B active | Qwen3.8-Flash-Next<br>125B total, 6B active |
+| --- | --- | --- | --- | --- |
+| **Intelligence Index total** | **35.7** | 30.7 | 24.7 | 28.2 |
+| AA-Briefcase v1.1 | **54.6** | 51.4 | 49.4 | 53.2 |
+| AutomationBench-AA | **70.2** | 45.6 | 57.9 | 55.9 |
+| GDP.pdf | 23.6 | **25.2** | 15.6 | 15.6 |
+| FrontierCode 2.0-AA | **28.2** | 25.4 | 16.1 | 27.1 |
+| Terminal-Bench 4.1 | **32.8** | 13.6 | 21.2 | 24.2 |
+| Terminal-Bench-Science 0.1 | **18.1** | 5.7 | 5.2 | 7.1 |
+| CritPt v2 Hard | **40.0** | 35.0 | 13.5 | 24.5 |
+| AA-Omniscience v1.1 Accuracy | 19.7 | **33.8** | 18.9 | 23.5 |
+| AA-Omniscience v1.1 Non-hallucination | **82.4** | 73.3 | 79.6 | 53.2 |
+| HLE-Diamond | 24.6 | **28.7** | 11.1 | 16.3 |
+
+Parameter counts are as reported by each model's maker. Qwen4 35B A3B's 35B excludes its 20B n-gram embedding and 2B MTP head, and Qwen3.8-Flash-Next's 125B excludes its 51B n-gram embedding and 4B MTP head.
+
+### Artificial Analysis Coding Agent Index v2.1
+
+The equal-weight average of three agentic coding evaluations, each run in a coding-agent harness: Terminal-Bench 4.1, SWE-Atlas-QnA-AA and FrontierCode 2.0.
+
+| Benchmark | Mistral 5 Nano Preview (Max)<br>95.2B total, 6.7B active<br>Mistral Vibe | GLM-5.3-Flash (Max)<br>320B total, 18B active<br>Mistral Vibe | Inkling 2 Small<br>594B total, 17B active | Qwen4 35B A3B (xhigh)<br>35B total, 3B active | Qwen3.8-Flash-Next<br>125B total, 6B active |
+| --- | --- | --- | --- | --- | --- |
+| **Coding Agent Index total** | 31.1 | **36.8** | – | – | – |
+| Terminal-Bench 4.1 | 25.8 | **34.3** | – | – | – |
+| SWE-Atlas-QnA-AA | 48.4 | **57.3** | – | – | – |
+| FrontierCode 2.0 | **19.2** | 18.8 | – | – | – |
+
+Artificial Analysis has not yet published Coding Agent Index scores for Inkling 2 Small, Qwen4 35B A3B or Qwen3.8-Flash-Next (–). For reference, we compare against GLM-5.3-Flash, a considerably larger open-weight model (320B total, 18B active parameters, versus Nano's 95.2B total and 6.7B active), run by Artificial Analysis in the same Mistral Vibe harness as Nano.
+
+### Artificial Analysis Cyber Index v1
+
+Preliminary. The equal-weight average of three defensive-security evaluations, each starting from source code: finding and patching weaknesses (CWE-Bench-AA), triaging scanner findings (DeepsecBench-AA, F2 score), and finding, reproducing and patching memory-safety bugs (CyberGym-E2E-AA).
+
+| Benchmark | Mistral 5 Nano Preview<br>95.2B total, 6.7B active | GLM-5.3-Flash (Max)<br>320B total, 18B active | Inklin
+
+```python
+#!/usr/bin/env python3
+"""Convert the official Mistral 5 Nano release (params.json + consolidated-*.safetensors) into an MLX checkpoint
+that oMLX's mistral_large5 runtime loads.
+  - routed experts: native MXFP4 bytes passed through untouched (exact)
+  - trunk matrices that are Q8_0 in the GGUF: 8-bit affine (group 64 = same 8.5 bits/weight as Q8_0), scale/bias
+    rounded to bf16 *before* the codes are chosen, so the stored weights are a consistent 8-bit quantization
+  - router gate, embeddings, norms, small GDP matrices: bf16 as released (>= GGUF precision)
+Run with the vendored oMLX python.  usage: convert.py <out_dir> [--gs 64] [--trunk q8|bf16]
+"""
+import json, re, sys, os, time, argparse
+from pathlib import Path
+import numpy as np
+import mlx.core as mx
+from omlx.patches.mistral_large5 import oq as moq
+from omlx.patches.mistral_large5.config import ModelConfig, blocks_of_sublayers
+
+ap = argparse.ArgumentParser(); ap.add_argument('out'); ap.add_argument('--gs', type=int, default=64)
+ap.add_argument('--trunk', default='q8'); ap.add_argument('--src', default=os.path.expanduser('~/models/mistral-5-nano/official'))
+args = ap.parse_args()
+SRC, OUT, GS = Path(args.src), Path(args.out), args.gs
+OUT.mkdir(parents=True, exist_ok=True)
+params = json.loads((SRC / 'params.json').read_text())
+cfg = ModelConfig.from_mistral_params(params); cfg.vision_config = None
+cfgd = cfg.to_dict()
+text = cfgd['text_config']
+blocks = blocks_of_sublayers(text['hybrid_layer_pattern'])
+sanitize = moq.sanitizer(cfgd, text_only=True)
+
+raw = {}
+for shard in sorted(SRC.glob('consolidated-*.safetensors')):
+    raw.update(mx.load(str(shard)))          # lazy
+print('release tensors:', len(raw))
+
+Q8_SUFFIX = ('.self_attn.wqkv_gate.weight', '.self_attn.qkv_proj.weight', '.self_attn.o_proj.weight',
+             '.mlp.routed_expert_down_proj.weight', '.mlp.routed_expert_up_proj.weight',
+             '.mlp.shared_experts.w1.weight', '.mlp.shared_experts.w2.weight', '.mlp.w1.weight', '.mlp.w2.weight',
+             '.self_attn.indexer.wq_b.weight', 'lm_head.weight', '.mtp.eagle_linear.weight')
+quant_spec = {}
+stats = []
+
+def quant8(name, w):
+    """8-bit affine, w ~= q*s + b with q in 0..255; s,b representable in bf16; returns packed uint32, s, b."""
+    w = w.astype(mx.float32); o, i = w.shape
+    g = w.reshape(o, i // GS, GS)
+    lo = g.min(-1); hi = g.max(-1)
+    b = lo.astype(mx.bfloat16)
+    s = mx.maximum((hi - b.astype(mx.float32)) / 255.0, 1e-12).astype(mx.bfloat16)
+    sf = s.astype(mx.float32)[..., None]; bf = b.astype(mx.float32)[..., None]
+    q = mx.clip(mx.round((g - bf) / sf), 0, 255)
+    err = (q * sf + bf - g)
+    snr = 10 * mx.log10(mx.sum(g * g) / mx.maximum(mx.sum(err * err), 1e-30))
+    # Q8_0 reference error on the same tensor (blocks of 32, symmetric, fp16 scale)
+    g32 = w.reshape(o, i // 32, 32); d = (mx.abs(g32).max(-1, keepdims=True) / 127).astype(mx.float16).astype(mx.float32)
+    e0 = mx.clip(mx.round(g32 / mx.where(d == 0, 1, d)), -127, 127) * d - g32
+    snr0 = 10 * mx.log10(mx.sum(g32 * g32) / mx.maximum(mx.sum(e0 * e0), 1e-30))
+    packed = q.astype(mx.uint8).reshape(o, i).view(mx.uint32)
+    mx.eval(packed, s, b, snr, snr0)
+    stats.append((name, snr.item(), snr0.item(), o * i))
+    return packed, s, b
+
+def emit(out):
+    final = {}
+    for name, v in out.items():
+        stem = name.removesuffix('.weight')
+        if '.switch_mlp.' in name and name.endswith('.weight'):
+            final[name] = v.view(mx.uint32)                      # MXFP4 nibbles, native
+            quant_spec[stem] = {'bits': 4, 'group_size': 32, 'mode': 'mxfp4'}
+        elif name.endswith('.scales'):
+            final[name] = v
+        elif args.trunk == 'q8' and name.endswith(Q8_SUFFIX) and v.ndim == 2:
+            final[name], final[stem + '.scales'], final[stem + '.biases'] = quant8(name, v)
+            quant_spec[stem] = {'bits': 8, 'group_size': GS, 'mode': 'affine'}
+        else:
+            final[name] = v
+    return final
+
+def split_scales(keys):
+    w, sc = {}, {}
+    for k in keys:
+        (sc if k.endswith('.weight_scale') else w)[k] = raw[k]
+    return w, sc
+
+def expert_scales(sc, stem_of):
+    groups = {}
+    for k, v in sc.items():
+        m = re.fullmatch(r'(mtp_layers|layers)\.(\d+)\.experts\.(\d+)\.(w[12])\.weight_scale', k)
+        groups.setdefault((stem_of(m[1], int(m[2])), m[4]), {})[int(m[3])] = v
+    return {f'{stem}.mlp.switch_mlp.{p}.scales': mx.stack([mem[i] for i in range(text['n_routed_experts'])])
+            for (stem, p), mem in groups.items()}
+
+def stem_of(kind, idx):
+    return f'language_model.mtp.layers.{idx}' if kind == 'mtp_layers' else f'language_model.model.layers.{blocks[idx]}'
+
+by_block, mtp_keys, top_keys = {}, [], []
+for k in raw:
+    if k.startswith(('vision_encoder.', 'patch_merger.', 'pre_mm_projector_norm.', 'vision_language_adapter.')): continue
+    if m := re.match(r'layers\.(\d+)\.', k): by_block.setdefault(blocks[int(m[1])], []).append(k)
+    elif k.startswith('mtp_layers.'): mtp_keys.append
+```

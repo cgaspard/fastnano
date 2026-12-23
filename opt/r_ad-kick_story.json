@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "ad-kick",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 388.7,
+  "decode_tok_s": 87.2,
+  "wall_s": 18.46,
+  "reasoning_chars": 4701,
+  "answer_head": "### The Morning After\n\nOn Blackrock Island, keeper Elias Venn had one rule: never argue with the weather.\n\nThe radio arrived in a crate of oranges washed up aft"
+ },
+ {
+  "engine": "ad-kick",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.14,
+  "prefill_tok_s": 344.1,
+  "decode_tok_s": 89.9,
+  "wall_s": 17.94,
+  "reasoning_chars": 6854,
+  "answer_head": ""
+ }
+]

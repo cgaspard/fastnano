@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-minp0-d2",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 377.7,
+  "decode_tok_s": 76.4,
+  "wall_s": 21.05,
+  "reasoning_chars": 4248,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio came ashore in a fishing crate, half buried beneath the lighthouse steps.\n\nIt was a wooden box no larger than a Bible, with a "
+ },
+ {
+  "engine": "fast-minp0-d2",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.16,
+  "prefill_tok_s": 300.0,
+  "decode_tok_s": 71.4,
+  "wall_s": 22.55,
+  "reasoning_chars": 6733,
+  "answer_head": "### The Forecast\n\nKeeper Mara Venn found the radio in a crate marked *UNSOUNDING EQUIPMENT*, beneath the lighthouse stairs. It was a squat black box with one di"
+ }
+]

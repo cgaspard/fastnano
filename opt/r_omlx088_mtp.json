@@ -1,0 +1,80 @@
+[
+ {
+  "engine": "omlx088-mtp",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.14,
+  "prefill_tok_s": 346.0,
+  "decode_tok_s": 76.5,
+  "wall_s": 21.03,
+  "reasoning_chars": 7080,
+  "answer_head": ""
+ },
+ {
+  "engine": "omlx088-mtp",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 384.2,
+  "decode_tok_s": 79.8,
+  "wall_s": 20.17,
+  "reasoning_chars": 6878,
+  "answer_head": ""
+ },
+ {
+  "engine": "omlx088-mtp",
+  "case": "code",
+  "rep": 1,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.16,
+  "prefill_tok_s": 373.2,
+  "decode_tok_s": 88.0,
+  "wall_s": 18.34,
+  "reasoning_chars": 6771,
+  "answer_head": ""
+ },
+ {
+  "engine": "omlx088-mtp",
+  "case": "code",
+  "rep": 2,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 397.5,
+  "decode_tok_s": 91.5,
+  "wall_s": 17.63,
+  "reasoning_chars": 6690,
+  "answer_head": ""
+ },
+ {
+  "engine": "omlx088-mtp",
+  "case": "long8k",
+  "rep": 1,
+  "prompt_tokens": 11692,
+  "completion_tokens": 138,
+  "ttft_s": 5.25,
+  "prefill_tok_s": 2226.3,
+  "decode_tok_s": 98.4,
+  "wall_s": 6.64,
+  "reasoning_chars": 425,
+  "answer_head": "The first event involving the stage riser occurred at **08:03:12**, when a loud bang was heard from the east stairwell."
+ },
+ {
+  "engine": "omlx088-mtp",
+  "case": "long8k",
+  "rep": 2,
+  "prompt_tokens": 11692,
+  "completion_tokens": 198,
+  "ttft_s": 4.13,
+  "prefill_tok_s": 2828.0,
+  "decode_tok_s": 95.9,
+  "wall_s": 6.19,
+  "reasoning_chars": 640,
+  "answer_head": "The first event involving the stage riser on day 3 was at **08:03:12**, a loud bang from the east stairwell."
+ }
+]

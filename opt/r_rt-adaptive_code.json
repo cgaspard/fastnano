@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "rt-adaptive",
+  "case": "code",
+  "rep": 1,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 393.9,
+  "decode_tok_s": 98.4,
+  "wall_s": 16.4,
+  "reasoning_chars": 6745,
+  "answer_head": ""
+ },
+ {
+  "engine": "rt-adaptive",
+  "case": "code",
+  "rep": 2,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.17,
+  "prefill_tok_s": 368.9,
+  "decode_tok_s": 94.3,
+  "wall_s": 17.13,
+  "reasoning_chars": 6606,
+  "answer_head": ""
+ }
+]

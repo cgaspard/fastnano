@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-adaptive",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 386.5,
+  "decode_tok_s": 78.1,
+  "wall_s": 20.61,
+  "reasoning_chars": 4446,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio came ashore in a crate of oranges, though Mara had seen no crate, no oranges, and no ship that might have carried them.\n\nShe f"
+ },
+ {
+  "engine": "fast-adaptive",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 375.7,
+  "decode_tok_s": 81.9,
+  "wall_s": 19.65,
+  "reasoning_chars": 7238,
+  "answer_head": ""
+ }
+]

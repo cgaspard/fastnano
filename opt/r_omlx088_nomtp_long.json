@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "omlx088-nomtp",
+  "case": "long8k",
+  "rep": 1,
+  "prompt_tokens": 11692,
+  "completion_tokens": 118,
+  "ttft_s": 3.65,
+  "prefill_tok_s": 3207.6,
+  "decode_tok_s": 60.9,
+  "wall_s": 5.57,
+  "reasoning_chars": 343,
+  "answer_head": "On day 3, the first event involving the stage riser occurred at **08:03:12**."
+ },
+ {
+  "engine": "omlx088-nomtp",
+  "case": "long8k",
+  "rep": 2,
+  "prompt_tokens": 11692,
+  "completion_tokens": 110,
+  "ttft_s": 3.85,
+  "prefill_tok_s": 3039.7,
+  "decode_tok_s": 60.8,
+  "wall_s": 5.64,
+  "reasoning_chars": 336,
+  "answer_head": "The first event involving the stage riser occurred at **08:03:12** local time."
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-minp1-d3",
+  "case": "code",
+  "rep": 1,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 396.3,
+  "decode_tok_s": 88.8,
+  "wall_s": 18.17,
+  "reasoning_chars": 6678,
+  "answer_head": ""
+ },
+ {
+  "engine": "fast-minp1-d3",
+  "case": "code",
+  "rep": 2,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.18,
+  "prefill_tok_s": 341.5,
+  "decode_tok_s": 85.9,
+  "wall_s": 18.8,
+  "reasoning_chars": 6309,
+  "answer_head": "\"\"\"A thread-safe, generic LRU cache with optional TTL expiration.\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nimport unittest\nfrom coll"
+ }
+]

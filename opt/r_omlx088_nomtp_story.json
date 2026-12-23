@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "omlx088-nomtp",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 373.2,
+  "decode_tok_s": 63.4,
+  "wall_s": 25.33,
+  "reasoning_chars": 6997,
+  "answer_head": ""
+ },
+ {
+  "engine": "omlx088-nomtp",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1581,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 358.5,
+  "decode_tok_s": 63.3,
+  "wall_s": 25.09,
+  "reasoning_chars": 3496,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio came ashore with the wreck of the *Mercy Bell*, half buried in the shingle below Blackwake Light. Mara found it in the lightho"
+ }
+]

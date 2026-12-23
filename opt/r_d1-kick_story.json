@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "d1-kick",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 401.7,
+  "decode_tok_s": 96.7,
+  "wall_s": 16.66,
+  "reasoning_chars": 7040,
+  "answer_head": ""
+ },
+ {
+  "engine": "d1-kick",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 377.7,
+  "decode_tok_s": 96.5,
+  "wall_s": 16.7,
+  "reasoning_chars": 7081,
+  "answer_head": ""
+ }
+]

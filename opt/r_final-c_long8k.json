@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "final-c",
+  "case": "long8k",
+  "rep": 1,
+  "prompt_tokens": 11692,
+  "completion_tokens": 129,
+  "ttft_s": 4.41,
+  "prefill_tok_s": 2648.3,
+  "decode_tok_s": 120.8,
+  "wall_s": 5.47,
+  "reasoning_chars": 356,
+  "answer_head": "The first event involving the stage riser occurred at **08:03:12**, when a loud bang was heard from the east stairwell."
+ },
+ {
+  "engine": "final-c",
+  "case": "long8k",
+  "rep": 2,
+  "prompt_tokens": 11692,
+  "completion_tokens": 160,
+  "ttft_s": 5.95,
+  "prefill_tok_s": 1966.4,
+  "decode_tok_s": 123.8,
+  "wall_s": 7.23,
+  "reasoning_chars": 502,
+  "answer_head": "The first event involving the stage riser was at **08:03:12**."
+ }
+]

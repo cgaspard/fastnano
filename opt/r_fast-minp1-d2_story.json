@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-minp1-d2",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 383.6,
+  "decode_tok_s": 76.9,
+  "wall_s": 20.91,
+  "reasoning_chars": 6651,
+  "answer_head": "### Tomorrow, Fair\n\nThe radio had been in the boathouse for years, beneath a coil of rotten rope and a boat hook swollen with rust.\n\nMara found it on the mornin"
+ },
+ {
+  "engine": "fast-minp1-d2",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 327.0,
+  "decode_tok_s": 75.7,
+  "wall_s": 21.28,
+  "reasoning_chars": 6273,
+  "answer_head": "**Tomorrow\u2019s Weather**\n\nBy the time Mara Bell found the radio, she had lived at Gull Point long enough to know that the sea rarely kept appointments.\n\nFor nine "
+ }
+]

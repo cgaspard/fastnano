@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "fast-d3",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 386.9,
+  "decode_tok_s": 70.9,
+  "wall_s": 22.66,
+  "reasoning_chars": 4758,
+  "answer_head": "### Tomorrow, Clear\n\nFor twenty-three years, Mara had kept the light at Blackglass Point, and for twenty-three years, she had trusted only two things: the rotat"
+ },
+ {
+  "engine": "fast-d3",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 327.7,
+  "decode_tok_s": 72.4,
+  "wall_s": 22.22,
+  "reasoning_chars": 7040,
+  "answer_head": ""
+ }
+]

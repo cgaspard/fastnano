@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "ad-kick",
+  "case": "code",
+  "rep": 1,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.15,
+  "prefill_tok_s": 396.5,
+  "decode_tok_s": 101.7,
+  "wall_s": 15.87,
+  "reasoning_chars": 6640,
+  "answer_head": ""
+ },
+ {
+  "engine": "ad-kick",
+  "case": "code",
+  "rep": 2,
+  "prompt_tokens": 61,
+  "completion_tokens": 1600,
+  "ttft_s": 0.16,
+  "prefill_tok_s": 383.4,
+  "decode_tok_s": 106.1,
+  "wall_s": 15.23,
+  "reasoning_chars": 6505,
+  "answer_head": ""
+ }
+]

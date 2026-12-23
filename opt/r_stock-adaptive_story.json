@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "stock-adaptive",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 384.5,
+  "decode_tok_s": 75.8,
+  "wall_s": 21.22,
+  "reasoning_chars": 6227,
+  "answer_head": "### Tomorrow, at Nine\n\nThe radio was hidden behind a loose brick in the lighthouse cellar, wrapped in oilcloth and a child\u2019s yellow raincoat.\n\nMara found it on "
+ },
+ {
+  "engine": "stock-adaptive",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 374.4,
+  "decode_tok_s": 81.5,
+  "wall_s": 19.75,
+  "reasoning_chars": 6959,
+  "answer_head": ""
+ }
+]

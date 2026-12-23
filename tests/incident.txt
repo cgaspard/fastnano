@@ -1,0 +1,100 @@
+INCIDENT AUDIO TRANSCRIPT - Lakeview Middle School, Building B, east hallway sign B-14
+Source: automated speech-to-text of the sign microphone plus front-office radio channel 2. Times are local, from the sign clock. Speaker labels are best-effort.
+
+[07:41:02] (background) Hallway noise, lockers, many voices, laughter. Bell rings at 07:41:10.
+[07:41:15] Unknown student 1: Did you finish the science packet? Mr. Ortega said it's due first period.
+[07:41:19] Unknown student 2: Half. I'll copy the rest off Jaylen in homeroom.
+[07:41:24] Unknown student 1: He's not even here today, his mom texted my mom, they're at the dentist.
+[07:41:31] (background) Door closes, footsteps fade. Hallway gets quieter.
+[07:42:05] Radio, front office (Ms. Patel): Morning, all units, buses seven and twelve are running about ten minutes late, keep the east doors propped for the late drop-off until seven fifty-five.
+[07:42:14] Radio, custodian (Dale): Copy, east doors propped. I'll stay by B-wing till they're in.
+[07:43:40] (background) Cart wheels on tile, a squeak, a metal clank as something falls.
+[07:43:44] Custodian (Dale), near the sign: Oh come on. Every single morning with this cart.
+[07:43:51] Custodian (Dale): Okay. Okay, mop bucket's fine, nobody slip on that.
+[07:45:12] Teacher (Mrs. Hendricks): Boys, walk, please. You have four minutes, nobody is going to lock you out.
+[07:45:16] Unknown student 3: Sorry Mrs. H!
+[07:46:30] (background) Quiet hallway. HVAC hum.
+[07:48:02] Radio, front office (Ms. Patel): Bus seven is here, bus twelve is two minutes out.
+[07:49:55] (background) Group of students enters through the east doors, talking.
+[07:50:03] Unknown student 4: ...and then he just stood there like, bro, that's my seat.
+[07:50:07] Unknown student 5: Was the sub nice at least?
+[07:50:10] Unknown student 4: She made us do a seating chart. On a Friday.
+[07:52:18] Radio, custodian (Dale): East doors closed and locked, buses are in.
+[07:52:22] Radio, front office (Ms. Patel): Thank you Dale.
+[07:58:40] (background) Silence apart from HVAC. Classroom door opens and closes somewhere down the hall.
+[08:03:12] (background) A single loud sharp bang, short, from the direction of the east stairwell. Model note: gunshot head 0.31, YAMNet gun family 0.08, peak 97 dB.
+[08:03:14] Teacher (Mr. Ortega), from a doorway: What was that?
+[08:03:17] Teacher (Mrs. Hendricks): I think somebody dropped one of the lunch tables. They're setting up the cafeteria for the assembly.
+[08:03:22] Mr. Ortega: That loud? Okay. Kids, back inside, it's fine.
+[08:03:40] Radio, front office (Ms. Patel): Did anyone in B-wing hear a bang just now?
+[08:03:47] Radio, custodian (Dale): That was me, sorry. I knocked the folding stage riser over in the stairwell. Nobody's hurt, I'm picking it up now.
+[08:03:55] Radio, front office (Ms. Patel): Okay, thank you for telling me. Please let me know before you move those, the phones light up every time.
+[08:04:02] Radio, custodian (Dale): Will do. Ten-four.
+[08:10:30] (background) Quiet. One student walks past whistling.
+[08:15:05] Radio, front office (Ms. Patel): Heads up, we have a parent at the front desk, Mr. Reyes, he's upset about the bus situation, asking for the principal. Dr. Lin, are you available?
+[08:15:14] Radio, principal (Dr. Lin): I'm in the gym with the assembly crew. Tell him five minutes, offer him a seat and water.
+[08:21:40] Radio, front office (Ms. Patel): Dr. Lin, Mr. Reyes left. He said he'd email you instead. He was raising his voice a bit but he was fine, no issues.
+[08:21:48] Radio, principal (Dr. Lin): Okay, thanks. Log it in the visitor book please.
+[08:30:00] (background) Bell. Passing period. Loud hallway, many voices.
+[08:30:22] Unknown student 6: Yo, did you see the fight video? From the high school?
+[08:30:25] Unknown student 7: Everybody saw it. Don't show it here, Mr. Ortega will take your phone.
+[08:30:31] Unknown student 6: I'm not, relax.
+[08:31:10] Teacher (Mrs. Hendricks): Phones away in the hallway, you know the rule.
+[08:34:05] (background) Hallway quiet again.
+[08:47:33] (background) Shouting from the direction of room B-11, two voices, one adult, one teenage. Words unclear.
+[08:47:40] Teacher (Mr. Ortega), raised voice: Marcus, sit down. Sit down now. You do not get to throw things in my room.
+[08:47:44] Student (Marcus): I didn't throw it at anybody! It was the chair, it just fell over!
+[08:47:49] Mr. Ortega: Out. Go to the office. Right now.
+[08:47:53] (background) A door slams hard. Running footsteps in the hallway, getting closer to the sign, then passing it.
+[08:48:01] Radio, Mr. Ortega: Office, I'm sending Marcus Bell down, he's upset, he kicked a chair over. He's not hurting anybody but he's really worked up. He went toward the east stairwell, not toward the office.
+[08:48:10] Radio, front office (Ms. Patel): Copy. Dr. Lin, did you hear that?
+[08:48:14] Radio, principal (Dr. Lin): Copy, I'm heading to the east stairwell now. Counselor, can you meet me there? Ms. Alvarez?
+[08:48:20] Radio, counselor (Ms. Alvarez): On my way from A-wing, about two minutes.
+[08:49:02] (background) Footsteps returning toward the sign, slower. Heavy breathing. A sniff.
+[08:49:10] Student (Marcus), quietly, near the sign: This is so stupid. I didn't even do anything.
+[08:49:31] Principal (Dr. Lin), approaching: Marcus. Hey. I'm not here to yell at you. Can you walk with me for a minute?
+[08:49:36] Student (Marcus): He always blames me. It fell over.
+[08:49:40] Dr. Lin: Okay. I hear you. Let's go sit in Ms. Alvarez's office and talk about it. Nobody's in trouble right this second.
+[08:49:48] Counselor (Ms. Alvarez), arriving: Hi Marcus. You want a water? Come on.
+[08:49:55] (background) Three sets of footsteps walking away. Hallway quiet.
+[08:50:20] Radio, principal (Dr. Lin): Office, I have Marcus, we're with Ms. Alvarez. All good. Mr. Ortega, I'll come by your room at the bell.
+[08:50:27] Radio, Mr. Ortega: Thank you. Sorry about the noise.
+[09:05:40] (background) Quiet. HVAC hum. Distant music from the gym, assembly sound check, bass-heavy.
+[09:06:02] (background) Several loud rhythmic booms, evenly spaced, about once per second, eight in total, from the gym. Model note: gunshot head max 0.44, YAMNet gun family 0.12, then music class "Drum" 0.81.
+[09:06:15] Radio, front office (Ms. Patel): Whoever's doing the sound check, can you turn the drums down? I can hear it in the office.
+[09:06:21] Radio, unknown (AV student, Priya): Sorry! Turning down the subwoofer.
+[09:20:00] (background) Quiet.
+[09:34:11] Radio, front office (Ms. Patel): Fire drill reminder, it's at ten fifteen today, not ten thirty. Teachers please take your rosters.
+[09:34:20] Radio, principal (Dr. Lin): Confirming ten fifteen.
+[09:52:47] (background) Two students walking past the sign.
+[09:52:50] Unknown student 8: Is it true there's a lockdown drill too?
+[09:52:53] Unknown student 9: No, just fire. Lockdown was last month.
+[10:15:00] (background) Fire alarm sounds, continuous horn and strobe tone. Model note: alarm class "Smoke detector, smoke alarm" 0.93.
+[10:15:08] Teacher (Mrs. Hendricks), loud: Line up, single file, east doors, let's go, leave your bags.
+[10:15:30] (background) Many footsteps, orderly, moving toward the east doors. Some talking.
+[10:16:45] (background) Hallway empty. Alarm continues.
+[10:24:10] (background) Alarm stops.
+[10:26:02] Radio, principal (Dr. Lin): All clear, all clear, return to classrooms. Nice job everyone, three minutes forty to clear the building.
+[10:27:30] (background) Students returning through the east doors, chatter.
+[10:27:41] Unknown student 10: That was so cold outside.
+[10:27:44] Unknown student 11: At least we missed half of math.
+[10:41:15] Radio, front office (Ms. Patel): Dale, the boys' restroom by B-16 is flooding again, a teacher just called it in.
+[10:41:22] Radio, custodian (Dale): On it. Probably the same toilet. I'll bring the wet vac and put a cone out.
+[10:44:03] (background) Wheels on tile, cone placed, water running.
+[10:44:30] Custodian (Dale), near the sign: Nobody go in there, guys, use the one by the library.
+[10:44:34] Unknown student 12: Is it gross?
+[10:44:36] Custodian (Dale): You don't want to know. Go on.
+[10:58:12] Radio, front office (Ms. Patel): Dr. Lin, district called, they want the fire drill time logged by noon, and they asked if the B-wing camera by the stairwell got fixed.
+[10:58:20] Radio, principal (Dr. Lin): Not yet, the tech is coming Tuesday. Log the drill as three forty, please.
+[11:02:47] (background) Quiet. One door opens, a teacher walks past humming.
+[11:10:05] (background) Raised voices, two students, close to the sign. Scuffle sounds, a backpack hits the floor, a locker door bangs once.
+[11:10:08] Unknown student 13: Give it back! That's mine!
+[11:10:10] Unknown student 14: I was just looking at it, chill!
+[11:10:13] Teacher (Mrs. Hendricks), running steps: Hey! Hands off. Both of you. Now.
+[11:10:17] Unknown student 13: He took my phone out of my bag.
+[11:10:20] Mrs. Hendricks: Give it to me. Thank you. Nobody's hurt? Okay. You two, separate ends of the hall, I'm walking you both to the office.
+[11:10:31] Radio, Mrs. Hendricks: Office, I'm bringing two eighth graders down, a shoving match over a phone, no injuries, nothing thrown. Phone's with me.
+[11:10:38] Radio, front office (Ms. Patel): Copy, I'll let Dr. Lin know.
+[11:11:02] (background) Three sets of footsteps walking away. Hallway quiet.
+[11:25:40] Radio, principal (Dr. Lin): Office, the phone thing is sorted, parents called, both back in class by lunch.
+[11:30:00] (background) Bell. Lunch passing period. Loud hallway, normal chatter, laughter. End of transcript segment.

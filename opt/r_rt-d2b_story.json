@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "rt-d2b",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 386.6,
+  "decode_tok_s": 84.6,
+  "wall_s": 19.02,
+  "reasoning_chars": 6649,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio washed ashore in a crate of oranges, three days after the oranges had last been eaten at Blackglass Light.\n\nKeeper Elias Venn "
+ },
+ {
+  "engine": "rt-d2b",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1545,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 371.9,
+  "decode_tok_s": 87.0,
+  "wall_s": 17.88,
+  "reasoning_chars": 3340,
+  "answer_head": "**Tomorrow\u2019s Weather**\n\nThe radio arrived in a crate marked *Agricultural Implements*.\n\nNell found it while repairing the lighthouse roof after winter: a black "
+ }
+]

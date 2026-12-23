@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "final-d",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.17,
+  "prefill_tok_s": 279.1,
+  "decode_tok_s": 74.2,
+  "wall_s": 21.72,
+  "reasoning_chars": 7081,
+  "answer_head": ""
+ },
+ {
+  "engine": "final-d",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.17,
+  "prefill_tok_s": 276.0,
+  "decode_tok_s": 86.3,
+  "wall_s": 18.71,
+  "reasoning_chars": 5955,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio was inside a lobster pot, tangled in rope and seaweed, below the high-water mark.\n\nMara found it at low tide while searching f"
+ }
+]

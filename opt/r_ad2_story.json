@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "ad2",
+  "case": "story",
+  "rep": 1,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.12,
+  "prefill_tok_s": 394.7,
+  "decode_tok_s": 95.3,
+  "wall_s": 16.91,
+  "reasoning_chars": 6532,
+  "answer_head": "### Tomorrow\u2019s Weather\n\nThe radio was hidden inside a lobster trap, wrapped in oilcloth and coated with green salt.\n\nMara found it while clearing out the boatho"
+ },
+ {
+  "engine": "ad2",
+  "case": "story",
+  "rep": 2,
+  "prompt_tokens": 48,
+  "completion_tokens": 1600,
+  "ttft_s": 0.13,
+  "prefill_tok_s": 369.1,
+  "decode_tok_s": 96.6,
+  "wall_s": 16.69,
+  "reasoning_chars": 6948,
+  "answer_head": ""
+ }
+]

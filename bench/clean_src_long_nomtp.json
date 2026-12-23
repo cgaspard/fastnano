@@ -1,0 +1,28 @@
+[
+ {
+  "engine": "llama.cpp src nomtp",
+  "case": "long8k",
+  "rep": 1,
+  "prompt_tokens": 11692,
+  "completion_tokens": 144,
+  "ttft_s": 11.26,
+  "prefill_tok_s": 1038.7,
+  "decode_tok_s": 58.9,
+  "wall_s": 13.68,
+  "reasoning_chars": 412,
+  "answer_head": "The first stage-riser event on day 3 occurred at **08:03:12**, when a loud bang was heard from the east stairwell."
+ },
+ {
+  "engine": "llama.cpp src nomtp",
+  "case": "long8k",
+  "rep": 2,
+  "prompt_tokens": 11692,
+  "completion_tokens": 146,
+  "ttft_s": 11.94,
+  "prefill_tok_s": 978.9,
+  "decode_tok_s": 58.1,
+  "wall_s": 14.44,
+  "reasoning_chars": 416,
+  "answer_head": "On day 3, the first stage-riser event occurred at **08:03:12**, when a loud bang was heard near the east stairwell."
+ }
+]
