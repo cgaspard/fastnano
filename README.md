@@ -73,24 +73,114 @@ penalty or a JSON grammar run on oMLX's own path: still correct, slower. Text on
 listed in the header of `serve-fast.sh`. `FASTNANO_PYTHON=/path/to/python` points the scripts at another Python that has
 oMLX 0.8.8 installed.
 
-## What it changes
+## How it works
 
-- **Kernels** (`opt/fastnano/kernels.py`, `router.py`, `gdpconv.py`, `overlay.py`): Metal kernels for the routed
-  experts' sparse down-projection, the router and the front of the GDP mixer blocks.
-- **Output head** (`head.py`, `topk.py`): a screen that finds the tokens that can pass min-p and computes exact logits
-  only for those. Used for passes of up to 4 rows.
-- **Draft head** (`draft.py`, `mtpfold.py`, `minp.py`): the same idea for the MTP draft head, plus a compact sampler.
-- **Generation loop** (`runtime.py`): the next verify pass is built while the GPU is still busy, drafts are prepared
-  for either outcome of the pending verification, and the draft depth adapts to the acceptance rate.
-- **Copied drafts**: oMLX drafts by copying when the output repeats the prompt or earlier output. For this model it
-  verified 8 rows per pass; fastnano verifies up to 16. `copydraft.py` is an experimental copy policy, off by default.
-- **Prompt processing** (`hook.py`): 4,096-token chunks instead of 2,048.
+### The problem
+
+One generated token reads about 5.4 GB of weights. The M5 Max GPU streams memory at about 520 GB/s, so one pass of the
+model cannot take less than about 10 ms. Stock oMLX needs 15.4 ms, and even a perfect pass would give 97 tok/s, short
+of twice llama.cpp's 59.6. Doubling it needs two things: more than one token per pass, and passes that cost less.
+
+### Draft and verify
+
+The model ships with a small draft head (its MTP block, one extra layer) that guesses the next tokens from the last
+hidden state. oMLX's generation loop uses it for speculative decoding:
+
+1. The draft head proposes the next one to three tokens.
+2. One batched pass of the full model scores the last committed token and the drafts together, one row per token. That
+   gives the model's real distribution at every drafted position.
+3. Each draft is accepted or replaced by speculative sampling (the accept/reject rule of Leviathan et al. and Chen et
+   al.). The rule is exact for any proposal: the output has the model's own distribution however good or bad the drafts
+   are. Bad drafts only cost speed.
+
+On prose about half of the first drafts are accepted (about 1.6 tokens per pass), on code about two thirds. fastnano
+keeps this loop and its acceptance rule and makes every part of a cycle cheaper.
+
+### What fastnano changes
+
+**1. Routed experts: skip the weights that cannot matter** (`kernels.py`, `overlay.py`). Every MoE layer sends a token
+to 10 of 512 experts. After an expert's activation (a clamped squared ReLU) about 86% of its 4,096 hidden units are
+exactly zero, and a zero unit adds nothing to the down projection. The kernel computes the up projection together with
+a bit mask of the live units, then reads only the live columns from a column-major copy of the MXFP4 weights. This saves
+0.5 ms on a 1-row pass and 1.7 ms on a 4-row pass. The only difference from the stock kernel is float32 summation order
+(one bfloat16 ULP on 0.015% of outputs).
+
+**2. Fewer GPU dispatches** (`router.py`, `gdpconv.py`). A pass is about 920 GPU dispatches, each with 3 to 4 µs of
+fixed cost. The router tail (scores, top-10 selection, renormalised weights: five dispatches in each of the 28 MoE
+layers) is one kernel, and so is the front of each of the 32 mixer blocks (window concatenation, depthwise convolution,
+SiLU and the q/k/v/gate splits: about six dispatches). Both are bit-identical to the stock path.
+
+**3. Output head: a cheap screen, then exact values where they count** (`head.py`). The output head is 262,144 x 3,072
+8-bit weights, 0.86 GB read in full for every row (1.7 ms). A min-p sampler only uses tokens within -ln(min_p) = 5.3
+logits of the best one, typically 4 tokens. So the head first scores every token from the high four bits of each weight
+(half the bytes, error 0.18 logits standard deviation), then recomputes from the full 8-bit rows every token within
+5.3 + 6 logits of the best screened score. All other tokens keep a score far below the cut, so the sampler drops them
+exactly as it would have. On 1,368 test positions the surviving tokens and their values were identical to the stock
+head's. It saves 1.1 ms on a 1-row pass. It is used only when nothing reads the tail of the distribution (min-p or
+greedy sampling, no logit processors, no log-probabilities requested) and for passes of up to 4 rows.
+
+**4. Draft head: score 4,096 tokens, not 262,144** (`draft.py`, `topk.py`, `mtpfold.py`). Because the acceptance rule
+is exact for any proposal, the draft does not need the whole vocabulary. A 1-bit plane of the head (0.1 GB against the
+stock draft head's 0.43 GB) scores blocks of 64 tokens with popcounts, the 64 best blocks are rescored from the exact
+8-bit rows, and every other token is left out of the proposal. This costs 0.16 points of acceptance and takes the draft
+head and its draw from about 0.9 ms to 0.3 ms per drafted token. The 64 best candidates are found by counting in three
+wide kernels (18 µs against 115 µs, same result including the order of ties), and the draft block only finishes the
+entry the draft is read from.
+
+**5. Acceptance test on 64 candidates** (`minp.py`). The stock loop runs about fifty vocabulary-wide array operations
+per cycle for the acceptance test, the residual draws and the bonus draw. With min-p the surviving set is tiny (median
+4 tokens, 99th percentile 38), so the same arithmetic runs on the top 64 candidates as one compiled graph. When the
+64th candidate still passes the min-p cut, the cycle falls back to the stock dense path, so the sampled distribution is
+unchanged.
+
+**6. Generation loop: no idle GPU** (`runtime.py`). The stock loop waits for a pass, decides which drafts stand, drafts
+again and only then builds the next pass. fastnano hands the first layers of the next pass to the GPU while the host
+builds the rest (oMLX starts at layer 8), and prepares that pass on forked caches before the tokens of the current one are emitted. The next
+drafts are chained on the GPU behind the acceptance test for every possible outcome, so they exist before the host
+knows which drafts stood (this removes about 0.4 ms of idle GPU after every rejected draft). The number of drafts per
+cycle follows the measured acceptance: a second draft costs about 3 ms and pays for code, not for prose.
+
+**7. Copied drafts** (`runtime.py`). When the output repeats text from the prompt or from earlier output (file edits,
+quotes, extraction), oMLX drafts by copying instead of asking the draft head. For this model it verified 8 copied
+tokens per pass; fastnano verifies up to 16. This is where the 250-277 tok/s on file rewrites comes from.
+`copydraft.py` is an experimental policy for when to copy, off by default.
+
+**8. Prompt processing** (`hook.py`). Most of the gain over llama.cpp here is oMLX itself. fastnano raises the chunk
+size from 2,048 to 4,096 tokens: every chunk reads all 512 experts of all 28 MoE layers once (48 GB), so larger chunks
+spend less time per token on those reads (+6-11% on long cold prompts, about 3 GB more memory while a prompt is
+processed).
+
+### What each step bought
+
+Time of one cycle on prose with one draft, measured by replaying a recorded generation so that every variant sees the
+same tokens (`opt/loop_ab.py`, numbers from the work log):
+
+| Build | ms per cycle |
+|---|---|
+| oMLX 0.8.8 as shipped | 18.10 |
+| + sparse expert down projection | 17.36 |
+| + two-stage output head | 16.45 |
+| + cheap draft head | 15.93 |
+| + acceptance test on 64 candidates | 15.79 |
+
+In this replay 18.10 ms is 87 tok/s and 15.79 ms is 100 tok/s (about 1.58 tokens per cycle). The later steps (fused
+router and mixer front, counting top-64, compiled acceptance test, drafts chained for every outcome) brought the cycle
+to 15.1 ms, and starting the next pass earlier took the live loop from 94 to 98 tok/s at the time. Through the server
+prose now measures 96-103 tok/s.
+
+### Loading
 
 The overlay is loaded by `opt/fastnano/serve.py`, which arms the hooks and then runs oMLX's own `serve` command. It
 installs itself when oMLX finishes loading a checkpoint of this architecture; other models in the same server run
-stock oMLX.
+stock oMLX. Every part has its own switch (`FASTNANO_*`, listed in the header of `serve-fast.sh`).
+
+### Tried and dropped
 
 `opt/NOTES.md` is the work log: every measurement, and every approach that was tried and dropped with its numbers.
+Among the dropped ones: a provably exact screen for the output head (the rigorous error bound leaves tens of thousands
+of tokens to recompute), reading each expert once for all rows of a pass (bit-identical but not faster: the MXFP4 kernel
+is limited by decode compute, not by reads), one long-lived kernel for several dependent stages, tree and sibling
+drafts, reshaping the draft distribution, a 1-bit screen for the output head, and table-lookup MXFP4 decoding.
 
 ## Checks
 
